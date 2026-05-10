@@ -1,0 +1,83 @@
+*{
+    margin:0;
+    border:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+@font-face{
+    font-family: "Sunrise";
+    src: url("Fonts/romantic_sunrise/Romantic Sunrise.otf") format("opentype");
+}
+
+body
+{
+    font-family: "Sunrise";
+    font-weight: 400;
+}
+
+h2{
+    color: blueviolet;
+}
+
+img{
+    max-width: 100%;
+    height: auto;
+
+}
+
+figure{
+    display: block;
+}
+
+.container{
+
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.row{
+    display:flex;
+    flex-wrap: wrap;
+    margin: 0 -15px;
+}
+
+.col50{
+    max-width: 50%;
+    flex: 0 0 50%;
+    padding: 0 15px;
+}
+
+.about{
+    padding: 100px 0;
+    background-image: url("images/doraemon.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.details, .service{
+    padding: 100px 0;
+}
+
+.details, .about{
+    background-color: orangered;
+}
+
+.service{
+    background-color: lightcoral;
+}
+
+.about .row{
+    align-items: center;
+}
+
+.about p{
+    max-width: 700px;
+}
+
+.about img{
+    border-top-right-radius: 60px;
+     border-bottom-left-radius: 60px;
+}
